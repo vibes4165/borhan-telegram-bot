@@ -1,0 +1,9 @@
+BOT_TOKEN=8406668281:AAFUK_5DR-D-BZztayBqHxQJfrvAM9_P0D4
+ADMIN_ID=5261917850
+FORCE_CHANNEL_1=@online_incomevai
+FORCE_CHANNEL_2=@daraz_offerb
+WELCOME_MESSAGE=🎉 Welcome to Borhan Download Bot! 🔥
+🔗 যেকোনো social media ভিডিও link পাঠাও।
+🎁 Limit বাড়াতে /refer ব্যবহার করো।
+DAILY_LIMIT=5
+BOT_NAME=Borhan Download Bot
